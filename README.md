@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+<img width="408" height="408" alt="cat-pet" src="https://github.com/user-attachments/assets/186a7d71-fd69-4d78-993c-e962febf3b21" />
+
 <!--
 **Kal-Kestis/Kal-Kestis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
