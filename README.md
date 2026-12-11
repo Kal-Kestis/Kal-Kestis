@@ -1,5 +1,6 @@
 ## Hi there 👋
-Just a Goober coding stuff for fun
+<p>just a goober coding stuff for fun</p>
+
 certified pink poncho owner <img width="25" height="25" alt="Screenshot From 2026-12-09 14-09-57" src="https://github.com/user-attachments/assets/f3c6ff64-fd9b-4bb5-a6a5-4a061dd4eb96" /> <img width="25" height="25" alt="lightsaber" src="https://github.com/user-attachments/assets/5e9fbdcb-78f9-4b05-b196-69bca576f31b" />
 
 
